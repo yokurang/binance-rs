@@ -1,0 +1,11 @@
+# Rust
+/target
+**/*.rlib
+Cargo.lock
+
+# OS junk
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
